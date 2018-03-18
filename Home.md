@@ -26,4 +26,6 @@ Welcome to the SignalsAndSlotsJavaScriptImplementation wiki!
 
 First argument is name of signal, second: object with slot method, and third: name of the method.
 
+
+Live preview: https://jsbin.com/puwasuboza/edit?html,js,output
 **Enjoy :)**
