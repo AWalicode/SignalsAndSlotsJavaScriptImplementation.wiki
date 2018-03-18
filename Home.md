@@ -20,7 +20,7 @@ Welcome to the SignalsAndSlotsJavaScriptImplementation wiki!
 
 `this.signal_giveMeBagOfCandy();`
 
-**3.** Connect the signals with slots by using connect method on the object of the class: 
+**5.** Connect the signals with slots by using connect method on the object of the class: 
 
 			`this.child.connect("signal_giveMeBagOfCandy", this, "giveChildCandyBag");`
 
