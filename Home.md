@@ -6,10 +6,10 @@ Welcome to the SignalsAndSlotsJavaScriptImplementation wiki!
 
 `class SignalSlot {
 	constructor(){
-		//Array of slots
+		Array of slots
 		this.handlers = [];
 
-		//All Magic
+		All Magic
 		let regExp = new RegExp('^signal_');
 		Object.getOwnPropertyNames(Object.getPrototypeOf(this)).map((signal) => {
 			if(signal.match(regExp)){
